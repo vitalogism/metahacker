@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T02:48:20Z",
- "checked_until": 1796179700,
+ "updated": "2026-12-03T07:36:51Z",
+ "checked_until": 1796283411,
  "mainshock": "50319510",
  "events": [
   {
@@ -1537,7 +1537,7 @@
    "title": "Show HN: Build your custom feed on GitHub Pages (inspired by HackerTube)",
    "url": "https://ml.murfalo.com/",
    "points": 1,
-   "comments": 0,
+   "comments": 1,
    "fault": "reskin",
    "short": null,
    "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
