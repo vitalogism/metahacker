@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-05T07:56:24Z",
- "checked_until": 1796457384,
+ "updated": "2026-12-05T20:36:15Z",
+ "checked_until": 1796502975,
  "mainshock": "50319510",
  "events": [
   {
@@ -1539,6 +1539,18 @@
    "points": 1,
    "comments": 1,
    "fault": "reskin",
+   "short": null,
+   "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
+   "reviewed": false
+  },
+  {
+   "id": "50776886",
+   "t": 1796498507,
+   "title": "HackerTube for Android TV: The Videos Hacker News Recommends, on Your TV",
+   "url": "https://github.com/ephraimduncan/hackertube.tv",
+   "points": 1,
+   "comments": 0,
+   "fault": "mentioned-on",
    "short": null,
    "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
    "reviewed": false
