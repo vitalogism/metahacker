@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-07T08:24:40Z",
- "checked_until": 1796631880,
+ "updated": "2026-12-08T02:11:13Z",
+ "checked_until": 1796695873,
  "mainshock": "50319510",
  "events": [
   {
@@ -1549,6 +1549,18 @@
    "title": "HackerTube for Android TV: The Videos Hacker News Recommends, on Your TV",
    "url": "https://github.com/ephraimduncan/hackertube.tv",
    "points": 2,
+   "comments": 0,
+   "fault": "mentioned-on",
+   "short": null,
+   "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
+   "reviewed": false
+  },
+  {
+   "id": "50794106",
+   "t": 1796644131,
+   "title": "The podcast episodes Hacker News keeps recommending",
+   "url": "https://hackerepisodes.mintbird.io/",
+   "points": 1,
    "comments": 0,
    "fault": "mentioned-on",
    "short": null,
