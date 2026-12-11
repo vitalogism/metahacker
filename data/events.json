@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-10T22:56:20Z",
- "checked_until": 1796943380,
+ "updated": "2026-12-11T15:16:25Z",
+ "checked_until": 1797002185,
  "mainshock": "50319510",
  "events": [
   {
@@ -1584,8 +1584,20 @@
    "t": 1796933993,
    "title": "Going Deeper: An experiment in adapting HackerTube's model to other fields",
    "url": "https://producertube.org/",
-   "points": 3,
+   "points": 4,
    "comments": 1,
+   "fault": "mentioned-on",
+   "short": null,
+   "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
+   "reviewed": false
+  },
+  {
+   "id": "50853973",
+   "t": 1797001242,
+   "title": "Show HN: Frontpage Science- research papers discussed on HN, by field",
+   "url": "https://frontpagescience.com/",
+   "points": 1,
+   "comments": 0,
    "fault": "mentioned-on",
    "short": null,
    "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
