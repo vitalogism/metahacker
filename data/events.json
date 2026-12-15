@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-14T14:19:50Z",
- "checked_until": 1797257990,
+ "updated": "2026-12-15T14:01:30Z",
+ "checked_until": 1797343290,
  "mainshock": "50319510",
  "events": [
   {
@@ -1584,7 +1584,7 @@
    "t": 1796933993,
    "title": "Going Deeper: An experiment in adapting HackerTube's model to other fields",
    "url": "https://producertube.org/",
-   "points": 18,
+   "points": 19,
    "comments": 7,
    "fault": "mentioned-on",
    "short": null,
