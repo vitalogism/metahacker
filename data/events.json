@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T12:28:14Z",
- "checked_until": 1797769694,
+ "updated": "2026-12-20T21:41:56Z",
+ "checked_until": 1797802916,
  "mainshock": "50319510",
  "events": [
   {
@@ -1598,6 +1598,18 @@
    "url": "https://frontpagescience.com/",
    "points": 1,
    "comments": 1,
+   "fault": "mentioned-on",
+   "short": null,
+   "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
+   "reviewed": false
+  },
+  {
+   "id": "50981846",
+   "t": 1797801512,
+   "title": "Show HN: Books mentioned on Hacker News in 2026",
+   "url": "https://hn-readings.pages.dev/",
+   "points": 1,
+   "comments": 0,
    "fault": "mentioned-on",
    "short": null,
    "felt": "Detected by the instruments. Not yet reviewed by a seismologist.",
